@@ -1,5 +1,3 @@
-# User Strories
-
 ## Users
 
 * Administrator
