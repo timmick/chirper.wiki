@@ -1,6 +1,6 @@
 ## Users
 
-* Administrator
+* [link]url(https://github.com/timmick/chirper/wiki/Administrator-Abilities)Administrator
 * User
 
 ## User Abilities
